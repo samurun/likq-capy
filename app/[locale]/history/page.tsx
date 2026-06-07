@@ -21,6 +21,7 @@ export default async function HistoryPage({
       <header className="flex items-center justify-between">
         <Link
           href={`/${locale}`}
+          prefetch={false}
           className="font-mono text-xs tracking-wide text-muted-foreground hover:text-foreground"
         >
           ← {tt(activeTheme.meta.siteName, locale)}

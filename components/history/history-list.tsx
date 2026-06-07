@@ -70,7 +70,7 @@ export function HistoryList({
       >
         <p className="text-pretty text-foreground/70">{dict.ui.historyEmpty}</p>
         <Button asChild size="lg" className="rounded-full px-6">
-          <Link href={`/${locale}/quiz`}>{dict.ui.start}</Link>
+          <Link href={`/${locale}/quiz`} prefetch={false}>{dict.ui.start}</Link>
         </Button>
       </motion.div>
     );
@@ -117,6 +117,7 @@ export function HistoryList({
 
               <Link
                 href={`/${locale}/result/${record.archetype}`}
+                prefetch={false}
                 className="flex grow items-center gap-4"
               >
                 <div className="size-14 shrink-0">

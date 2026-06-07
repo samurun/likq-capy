@@ -16,7 +16,6 @@ import {
 } from "@/lib/quiz/score";
 import { addResult } from "@/lib/quiz/history";
 import { isTerminalNode, useQuizStore } from "@/lib/quiz/store";
-import { ARCHETYPE_IDS } from "@/lib/quiz/archetypes";
 import type { Locale } from "@/lib/quiz/types";
 import { activeTheme } from "@/lib/themes/active";
 import { tt } from "@/lib/themes/i18n";
@@ -55,14 +54,6 @@ export function QuizRunner({
   useEffect(() => {
     void useQuizStore.persist.rehydrate();
   }, []);
-
-  // Result pages are statically generated — prefetch once so the
-  // transition from final choice → result is essentially instant.
-  useEffect(() => {
-    for (const id of ARCHETYPE_IDS) {
-      router.prefetch(`/${locale}/result/${id}`);
-    }
-  }, [locale, router]);
 
   const isTerminal = isTerminalNode(currentNodeId);
 

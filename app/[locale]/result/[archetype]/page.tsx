@@ -97,6 +97,7 @@ export default async function ResultPage({
       <header className="mx-auto flex w-full max-w-xl items-center justify-between px-5 py-6">
         <Link
           href={`/${locale}`}
+          prefetch={false}
           className="font-mono text-xs tracking-wide text-muted-foreground hover:text-foreground"
         >
           ← {siteName}
