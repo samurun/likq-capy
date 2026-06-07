@@ -30,6 +30,7 @@ export default async function LandingPage({
       <footer className="flex flex-col items-center gap-3 pt-6 text-xs text-muted-foreground">
         <Link
           href={`/${locale}/history`}
+          prefetch={false}
           className="rounded-full border border-border bg-background/60 px-3 py-1 text-foreground/80 hover:bg-muted"
         >
           {dict.ui.viewHistory} →

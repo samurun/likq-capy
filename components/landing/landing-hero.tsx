@@ -86,7 +86,7 @@ export function LandingHero({
         whileTap={ctaTap}
       >
         <Button asChild size="lg" className="rounded-full px-6">
-          <Link href={`/${locale}/quiz`}>{dict.ui.start}</Link>
+          <Link href={`/${locale}/quiz`} prefetch={false}>{dict.ui.start}</Link>
         </Button>
       </motion.div>
     </motion.div>

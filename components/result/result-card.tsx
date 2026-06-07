@@ -205,10 +205,10 @@ export function ResultCard({
         />
         <div className="flex items-center gap-2">
           <Button asChild variant="ghost" size="sm">
-            <Link href={`/${locale}/history`}>{dict.ui.viewHistory}</Link>
+            <Link href={`/${locale}/history`} prefetch={false}>{dict.ui.viewHistory}</Link>
           </Button>
           <Button asChild variant="outline" size="sm">
-            <Link href={`/${locale}/quiz`}>{dict.ui.tryAnother}</Link>
+            <Link href={`/${locale}/quiz`} prefetch={false}>{dict.ui.tryAnother}</Link>
           </Button>
         </div>
       </motion.div>
